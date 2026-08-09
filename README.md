@@ -26,8 +26,6 @@
 
 ## 👨‍💻 About Me
 
-- ## 👨‍💻 About Me
-
 - 🎓 B.Tech Computer Science / Computer Engineering Graduate
 - ☁️ Aspiring Cloud & DevOps Engineer
 - 🐧 Linux enthusiast with hands-on experience
@@ -35,7 +33,6 @@
 - 🔧 Working with Docker, Kubernetes and Terraform
 - 🔄 Building CI/CD pipelines with GitHub Actions
 - 📊 Working with monitoring tools like Prometheus & Grafana
-- 🐍 Python developer with a focus on automation
 - 💡 Interested in Cloud Infrastructure, Automation and DevOps
 - 🎯 Open to Cloud, DevOps, AWS and Linux opportunities
 
@@ -49,7 +46,7 @@
 <img src="https://skillicons.dev/icons?i=aws" />
 </p>
 
-**AWS:** EC2 • S3 • IAM • VPC • RDS • CloudFormation • CloudWatch • EKS
+• AWS • EC2 • S3 • IAM • VPC • RDS • CloudFormation • CloudWatch • EKS
 
 ### DevOps
 
@@ -94,22 +91,3 @@ AWS infrastructure monitoring using:
 
 ---
 
-### 🐳 Dockerized Python Applicati
-## 🛠️ DevOps Tools
-
-```text
-AWS
-Linux
-Git
-GitHub
-Docker
-Docker Compose
-Kubernetes
-Terraform
-Ansible
-Jenkins
-GitHub Actions
-Prometheus
-Grafana
-Python
-Bash
