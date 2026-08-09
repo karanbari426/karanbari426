@@ -32,7 +32,6 @@
 - 🚀 Learning and building AWS cloud infrastructure
 - 🔧 Working with Docker, Kubernetes and Terraform
 - 🔄 Building CI/CD pipelines with GitHub Actions
-- 🐍 Python developer
 - 💡 Interested in Cloud Infrastructure, Automation and DevOps
 
 ---
@@ -62,7 +61,7 @@
 ### Programming
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css" />
+<img src="https://skillicons.dev/icons?i=python,cpp,html,css" />
 </p>
 
 ### Database
@@ -86,50 +85,11 @@ AWS infrastructure monitoring using:
 - Linux
 - Git & GitHub
 
-🔗 [View Project](YOUR_REPOSITORY_URL)
+🔗 [View Project]((https://github.com/karanbari426/AWS-Monitoring-Project))
 
 ---
 
-### 🐳 Dockerized Python Application
-
-Containerized Python application using:
-
-- Python
-- Docker
-- Docker Compose
-- Linux
-
-🔗 [View Project](YOUR_REPOSITORY_URL)
-
----
-
-### ☸️ Kubernetes / AWS EKS
-
-Hands-on Kubernetes deployment using:
-
-- Kubernetes
-- Amazon EKS
-- kubectl
-- eksctl
-- Docker
-
-🔗 [View Project](YOUR_REPOSITORY_URL)
-
----
-
-### 🔄 CI/CD Pipeline
-
-Automated application deployment using:
-
-- GitHub Actions
-- Docker
-- Git
-- AWS
-
-🔗 [View Project](YOUR_REPOSITORY_URL)
-
----
-
+### 🐳 Dockerized Python Applicati
 ## 🛠️ DevOps Tools
 
 ```text
