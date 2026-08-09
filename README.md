@@ -26,13 +26,18 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 B.Tech Computer Science / Computer Engineering Student
+- ## 👨‍💻 About Me
+
+- 🎓 B.Tech Computer Science / Computer Engineering Graduate
 - ☁️ Aspiring Cloud & DevOps Engineer
-- 🐧 Linux enthusiast
-- 🚀 Learning and building AWS cloud infrastructure
+- 🐧 Linux enthusiast with hands-on experience
+- 🚀 Building and managing AWS cloud infrastructure
 - 🔧 Working with Docker, Kubernetes and Terraform
 - 🔄 Building CI/CD pipelines with GitHub Actions
+- 📊 Working with monitoring tools like Prometheus & Grafana
+- 🐍 Python developer with a focus on automation
 - 💡 Interested in Cloud Infrastructure, Automation and DevOps
+- 🎯 Open to Cloud, DevOps, AWS and Linux opportunities
 
 ---
 
